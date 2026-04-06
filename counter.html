@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <style>
+        body {
+            overflow: hidden;
+            background-color: grey;
+        }
+
+        .container {
+            height: 300px;
+            width: 400px;
+            background-color: antiquewhite;
+            margin: 100px 35%;
+            justify-content: center;
+            text-align: center;
+        }
+
+        h1 {
+            padding-top: 10%;
+            font-size: 5rem;
+        }
+
+        .controls {
+            display: flex;
+            font-size: 3rem;
+            gap: 10px;
+            padding: 10px;
+            margin-top: 25%
+        }
+
+        button {
+            padding: 10px;
+            width: 100px;
+            color: white;
+            border: none;
+        }
+
+        button:nth-child(1) {
+            background-color: red;
+        }
+
+        button:nth-child(2) {
+            background-color: gray;
+            width: 200px;
+        }
+
+        button:nth-child(3) {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="timer">
+            <h1>0</h1>
+        </div>
+        <div class="controls">
+            <button onclick="decrease()">-</button>
+            <button onclick="reset()">Reset</button>
+            <button onclick="increase()">+</button>
+        </div>
+    </div>
+    <script>
+        let time = 0;
+        let timer = document.querySelector('h1');
+        function increase() {
+            if (time >= 0) {
+                let change = ++time;
+                timer.innerText = change;
+            }
+        }
+        time = change;
+        function decrease() {
+            if (time >= 0) {
+                let update = --time;
+                timer.innerText = update;
+            }
+        }
+        function reset() {
+            timer.innerText = '0';
+            time = 0;
+        }
+    </script>
+</body>
+
+</html>
